@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "KSK Technology",
+    "slug": "ksk-technology",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#081018"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#081018"
+      }
+    }
+  }
+}
